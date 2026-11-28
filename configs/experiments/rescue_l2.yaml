@@ -1,0 +1,5 @@
+experiment: rescue_l2
+description: Frozen L2 rules on unmapped B5 results
+method: rescue
+rescue_rule: L2.json
+candidate_pool: pre_nms_keep

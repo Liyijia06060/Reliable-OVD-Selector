@@ -1,0 +1,32 @@
+# Python environments and generated files
+.venv*/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+# Runs, data, checkpoints and private configuration
+outputs/
+# Unpublished results and internal verification records are kept outside Git.
+assets/verification/
+assets/historical/index.json
+src/reliable_ovd_selector/resources/historical_results.json
+assets/local/
+models/local/
+legacy/original/
+*.local.yaml
+*.local.ps1
+.env*
+*.joblib
+*.pt
+*.pth
+*.safetensors
+*.faiss
+*.npy
+# Author-approved main-method release assets only.
+!/models/Selector.joblib
+!/assets/lexicons/lexicon_ViTL14_336_openai/index.faiss
+!/assets/lexicons/lexicon_ViTL14_336_openai/T.npy

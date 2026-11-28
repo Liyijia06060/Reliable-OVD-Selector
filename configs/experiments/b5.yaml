@@ -1,0 +1,4 @@
+experiment: b5
+description: Historical B5 rescoring; pre_nms_keep; class-agnostic NMS
+method: b5
+candidate_pool: pre_nms_keep

@@ -1,0 +1,6 @@
+experiment: standard_m2
+description: Paper M2 mapping without COCO80 fallback
+method: support
+protocol: standard
+alignment:
+  mode: M2

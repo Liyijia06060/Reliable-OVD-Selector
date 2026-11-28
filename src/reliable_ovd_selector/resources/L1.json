@@ -1,0 +1,1098 @@
+{
+  "schema_version": 4,
+  "map_version": "a2_l1_l2_rescue_map_v0",
+  "map_status": "frozen_a2_default",
+  "enabled_levels": [
+    1,
+    2
+  ],
+  "apply_policy": {
+    "a2_is_default_from_now_on": true,
+    "apply_only_to": "baseline_unmapped_predictions",
+    "preserve_baseline_mapped_predictions": true,
+    "preserve_original_score": true,
+    "rerun_nms": false
+  },
+  "rules": [
+    {
+      "source_label": "baby",
+      "source_label_norm": "baby",
+      "level": 1,
+      "status": "a2_l1_from_previous_work",
+      "reason": "human_hyponym",
+      "rescue_mode": "l1_unique_target",
+      "selection_policy": "unique_target",
+      "allowed_targets": [
+        {
+          "target_name": "person",
+          "target_category_id": 1,
+          "target_contiguous_id": 0
+        }
+      ],
+      "thresholds": {
+        "target_name_field": "coco80_name",
+        "target_id_field": "coco80_id"
+      }
+    },
+    {
+      "source_label": "beefburger",
+      "source_label_norm": "beefburger",
+      "level": 1,
+      "status": "a2_l1_from_previous_work",
+      "reason": "food_subtype",
+      "rescue_mode": "l1_unique_target",
+      "selection_policy": "unique_target",
+      "allowed_targets": [
+        {
+          "target_name": "sandwich",
+          "target_category_id": 54,
+          "target_contiguous_id": 48
+        }
+      ],
+      "thresholds": {
+        "target_name_field": "coco80_name",
+        "target_id_field": "coco80_id"
+      }
+    },
+    {
+      "source_label": "brownie",
+      "source_label_norm": "brownie",
+      "level": 1,
+      "status": "a2_l1_from_previous_work",
+      "reason": "food_subtype",
+      "rescue_mode": "l1_unique_target",
+      "selection_policy": "unique_target",
+      "allowed_targets": [
+        {
+          "target_name": "cake",
+          "target_category_id": 61,
+          "target_contiguous_id": 55
+        }
+      ],
+      "thresholds": {
+        "target_name_field": "coco80_name",
+        "target_id_field": "coco80_id"
+      }
+    },
+    {
+      "source_label": "burger",
+      "source_label_norm": "burger",
+      "level": 1,
+      "status": "a2_l1_from_previous_work",
+      "reason": "food_subtype",
+      "rescue_mode": "l1_unique_target",
+      "selection_policy": "unique_target",
+      "allowed_targets": [
+        {
+          "target_name": "sandwich",
+          "target_category_id": 54,
+          "target_contiguous_id": 48
+        }
+      ],
+      "thresholds": {
+        "target_name_field": "coco80_name",
+        "target_id_field": "coco80_id"
+      }
+    },
+    {
+      "source_label": "chaise",
+      "source_label_norm": "chaise",
+      "level": 1,
+      "status": "a2_l1_from_previous_work",
+      "reason": "furniture_subtype",
+      "rescue_mode": "l1_unique_target",
+      "selection_policy": "unique_target",
+      "allowed_targets": [
+        {
+          "target_name": "chair",
+          "target_category_id": 62,
+          "target_contiguous_id": 56
+        }
+      ],
+      "thresholds": {
+        "target_name_field": "coco80_name",
+        "target_id_field": "coco80_id"
+      }
+    },
+    {
+      "source_label": "child",
+      "source_label_norm": "child",
+      "level": 1,
+      "status": "a2_l1_from_previous_work",
+      "reason": "human_hyponym",
+      "rescue_mode": "l1_unique_target",
+      "selection_policy": "unique_target",
+      "allowed_targets": [
+        {
+          "target_name": "person",
+          "target_category_id": 1,
+          "target_contiguous_id": 0
+        }
+      ],
+      "thresholds": {
+        "target_name_field": "coco80_name",
+        "target_id_field": "coco80_id"
+      }
+    },
+    {
+      "source_label": "cupcake",
+      "source_label_norm": "cupcake",
+      "level": 1,
+      "status": "a2_l1_from_previous_work",
+      "reason": "food_subtype",
+      "rescue_mode": "l1_unique_target",
+      "selection_policy": "unique_target",
+      "allowed_targets": [
+        {
+          "target_name": "cake",
+          "target_category_id": 61,
+          "target_contiguous_id": 55
+        }
+      ],
+      "thresholds": {
+        "target_name_field": "coco80_name",
+        "target_id_field": "coco80_id"
+      }
+    },
+    {
+      "source_label": "fire engine",
+      "source_label_norm": "fire engine",
+      "level": 1,
+      "status": "a2_l1_from_previous_work",
+      "reason": "vehicle_alias_subtype",
+      "rescue_mode": "l1_unique_target",
+      "selection_policy": "unique_target",
+      "allowed_targets": [
+        {
+          "target_name": "truck",
+          "target_category_id": 8,
+          "target_contiguous_id": 7
+        }
+      ],
+      "thresholds": {
+        "target_name_field": "coco80_name",
+        "target_id_field": "coco80_id"
+      }
+    },
+    {
+      "source_label": "fire truck",
+      "source_label_norm": "fire truck",
+      "level": 1,
+      "status": "a2_l1_from_previous_work",
+      "reason": "vehicle_subtype",
+      "rescue_mode": "l1_unique_target",
+      "selection_policy": "unique_target",
+      "allowed_targets": [
+        {
+          "target_name": "truck",
+          "target_category_id": 8,
+          "target_contiguous_id": 7
+        }
+      ],
+      "thresholds": {
+        "target_name_field": "coco80_name",
+        "target_id_field": "coco80_id"
+      }
+    },
+    {
+      "source_label": "hamburger",
+      "source_label_norm": "hamburger",
+      "level": 1,
+      "status": "a2_l1_from_previous_work",
+      "reason": "food_subtype",
+      "rescue_mode": "l1_unique_target",
+      "selection_policy": "unique_target",
+      "allowed_targets": [
+        {
+          "target_name": "sandwich",
+          "target_category_id": 54,
+          "target_contiguous_id": 48
+        }
+      ],
+      "thresholds": {
+        "target_name_field": "coco80_name",
+        "target_id_field": "coco80_id"
+      }
+    },
+    {
+      "source_label": "handbasin",
+      "source_label_norm": "handbasin",
+      "level": 1,
+      "status": "a2_l1_from_previous_work",
+      "reason": "object_alias",
+      "rescue_mode": "l1_unique_target",
+      "selection_policy": "unique_target",
+      "allowed_targets": [
+        {
+          "target_name": "sink",
+          "target_category_id": 81,
+          "target_contiguous_id": 71
+        }
+      ],
+      "thresholds": {
+        "target_name_field": "coco80_name",
+        "target_id_field": "coco80_id"
+      }
+    },
+    {
+      "source_label": "induction cooker",
+      "source_label_norm": "induction cooker",
+      "level": 1,
+      "status": "a2_l1_from_previous_work",
+      "reason": "appliance_subtype",
+      "rescue_mode": "l1_unique_target",
+      "selection_policy": "unique_target",
+      "allowed_targets": [
+        {
+          "target_name": "oven",
+          "target_category_id": 79,
+          "target_contiguous_id": 69
+        }
+      ],
+      "thresholds": {
+        "target_name_field": "coco80_name",
+        "target_id_field": "coco80_id"
+      }
+    },
+    {
+      "source_label": "jeep",
+      "source_label_norm": "jeep",
+      "level": 1,
+      "status": "a2_l1_from_previous_work",
+      "reason": "vehicle_subtype",
+      "rescue_mode": "l1_unique_target",
+      "selection_policy": "unique_target",
+      "allowed_targets": [
+        {
+          "target_name": "car",
+          "target_category_id": 3,
+          "target_contiguous_id": 2
+        }
+      ],
+      "thresholds": {
+        "target_name_field": "coco80_name",
+        "target_id_field": "coco80_id"
+      }
+    },
+    {
+      "source_label": "limousine",
+      "source_label_norm": "limousine",
+      "level": 1,
+      "status": "a2_l1_from_previous_work",
+      "reason": "vehicle_subtype",
+      "rescue_mode": "l1_unique_target",
+      "selection_policy": "unique_target",
+      "allowed_targets": [
+        {
+          "target_name": "car",
+          "target_category_id": 3,
+          "target_contiguous_id": 2
+        }
+      ],
+      "thresholds": {
+        "target_name_field": "coco80_name",
+        "target_id_field": "coco80_id"
+      }
+    },
+    {
+      "source_label": "measuring cup",
+      "source_label_norm": "measuring cup",
+      "level": 1,
+      "status": "a2_l1_from_previous_work",
+      "reason": "container_subtype",
+      "rescue_mode": "l1_unique_target",
+      "selection_policy": "unique_target",
+      "allowed_targets": [
+        {
+          "target_name": "cup",
+          "target_category_id": 47,
+          "target_contiguous_id": 41
+        }
+      ],
+      "thresholds": {
+        "target_name_field": "coco80_name",
+        "target_id_field": "coco80_id"
+      }
+    },
+    {
+      "source_label": "muffin",
+      "source_label_norm": "muffin",
+      "level": 1,
+      "status": "a2_l1_from_previous_work",
+      "reason": "food_subtype",
+      "rescue_mode": "l1_unique_target",
+      "selection_policy": "unique_target",
+      "allowed_targets": [
+        {
+          "target_name": "cake",
+          "target_category_id": 61,
+          "target_contiguous_id": 55
+        }
+      ],
+      "thresholds": {
+        "target_name_field": "coco80_name",
+        "target_id_field": "coco80_id"
+      }
+    },
+    {
+      "source_label": "ostrich",
+      "source_label_norm": "ostrich",
+      "level": 1,
+      "status": "a2_l1_from_previous_work",
+      "reason": "animal_subtype",
+      "rescue_mode": "l1_unique_target",
+      "selection_policy": "unique_target",
+      "allowed_targets": [
+        {
+          "target_name": "bird",
+          "target_category_id": 16,
+          "target_contiguous_id": 14
+        }
+      ],
+      "thresholds": {
+        "target_name_field": "coco80_name",
+        "target_id_field": "coco80_id"
+      }
+    },
+    {
+      "source_label": "range (kitchen appliance)",
+      "source_label_norm": "range",
+      "level": 1,
+      "status": "a2_l1_from_previous_work",
+      "reason": "appliance_alias_subtype",
+      "rescue_mode": "l1_unique_target",
+      "selection_policy": "unique_target",
+      "allowed_targets": [
+        {
+          "target_name": "oven",
+          "target_category_id": 79,
+          "target_contiguous_id": 69
+        }
+      ],
+      "thresholds": {
+        "target_name_field": "coco80_name",
+        "target_id_field": "coco80_id"
+      }
+    },
+    {
+      "source_label": "seafowl",
+      "source_label_norm": "seafowl",
+      "level": 1,
+      "status": "a2_l1_from_previous_work",
+      "reason": "animal_subtype",
+      "rescue_mode": "l1_unique_target",
+      "selection_policy": "unique_target",
+      "allowed_targets": [
+        {
+          "target_name": "bird",
+          "target_category_id": 16,
+          "target_contiguous_id": 14
+        }
+      ],
+      "thresholds": {
+        "target_name_field": "coco80_name",
+        "target_id_field": "coco80_id"
+      }
+    },
+    {
+      "source_label": "sheepdog",
+      "source_label_norm": "sheepdog",
+      "level": 1,
+      "status": "a2_l1_from_previous_work",
+      "reason": "animal_subtype",
+      "rescue_mode": "l1_unique_target",
+      "selection_policy": "unique_target",
+      "allowed_targets": [
+        {
+          "target_name": "dog",
+          "target_category_id": 18,
+          "target_contiguous_id": 16
+        }
+      ],
+      "thresholds": {
+        "target_name_field": "coco80_name",
+        "target_id_field": "coco80_id"
+      }
+    },
+    {
+      "source_label": "sugar bowl",
+      "source_label_norm": "sugar bowl",
+      "level": 1,
+      "status": "a2_l1_from_previous_work",
+      "reason": "container_subtype",
+      "rescue_mode": "l1_unique_target",
+      "selection_policy": "unique_target",
+      "allowed_targets": [
+        {
+          "target_name": "bowl",
+          "target_category_id": 51,
+          "target_contiguous_id": 45
+        }
+      ],
+      "thresholds": {
+        "target_name_field": "coco80_name",
+        "target_id_field": "coco80_id"
+      }
+    },
+    {
+      "source_label": "tennis ball",
+      "source_label_norm": "tennis ball",
+      "level": 1,
+      "status": "a2_l1_from_previous_work",
+      "reason": "object_subtype",
+      "rescue_mode": "l1_unique_target",
+      "selection_policy": "unique_target",
+      "allowed_targets": [
+        {
+          "target_name": "sports ball",
+          "target_category_id": 37,
+          "target_contiguous_id": 32
+        }
+      ],
+      "thresholds": {
+        "target_name_field": "coco80_name",
+        "target_id_field": "coco80_id"
+      }
+    },
+    {
+      "source_label": "camper (vehicle)",
+      "source_label_norm": "camper (vehicle)",
+      "status": "l2_main_curated_v0",
+      "reason": "approved_for_main_l2_conservative_v0",
+      "rescue_mode": "conditional_current_target_top1",
+      "allowed_targets": [
+        {
+          "target_name": "truck",
+          "target_category_id": 8,
+          "target_contiguous_id": null
+        },
+        {
+          "target_name": "car",
+          "target_category_id": 3,
+          "target_contiguous_id": null
+        },
+        {
+          "target_name": "bus",
+          "target_category_id": 6,
+          "target_contiguous_id": null
+        }
+      ],
+      "thresholds": {
+        "min_score": 0.253687,
+        "min_objectness": 0.185917,
+        "min_coco80_pmax": 0.087694,
+        "min_margin80": 0.210938,
+        "min_gate_score80": 0.125979,
+        "target_name_field": "coco80_name",
+        "target_id_field": "coco80_id",
+        "do_not_change_score": true,
+        "do_not_renms": true
+      },
+      "test_time_rule": {
+        "only_apply_when_original_prediction_is_unmapped": true,
+        "target_name_field": "coco80_name",
+        "target_id_field": "coco80_id",
+        "current_target_must_be_in_allowed_targets": true,
+        "do_not_read_gt": true,
+        "do_not_change_score": true,
+        "do_not_change_bbox": true,
+        "do_not_renms": true,
+        "keep_original_open_label": true
+      },
+      "level": 2
+    },
+    {
+      "source_label": "duffel bag",
+      "source_label_norm": "duffel bag",
+      "status": "l2_main_curated_v0",
+      "reason": "approved_for_main_l2_conservative_v0",
+      "rescue_mode": "conditional_current_target_top1",
+      "allowed_targets": [
+        {
+          "target_name": "backpack",
+          "target_category_id": 27,
+          "target_contiguous_id": null
+        },
+        {
+          "target_name": "handbag",
+          "target_category_id": 31,
+          "target_contiguous_id": null
+        },
+        {
+          "target_name": "suitcase",
+          "target_category_id": 33,
+          "target_contiguous_id": null
+        }
+      ],
+      "thresholds": {
+        "min_score": 0.339406,
+        "min_objectness": 0.121227,
+        "min_coco80_pmax": 0.177106,
+        "min_margin80": 0.21875,
+        "min_gate_score80": 0.149528,
+        "target_name_field": "coco80_name",
+        "target_id_field": "coco80_id",
+        "do_not_change_score": true,
+        "do_not_renms": true
+      },
+      "test_time_rule": {
+        "only_apply_when_original_prediction_is_unmapped": true,
+        "target_name_field": "coco80_name",
+        "target_id_field": "coco80_id",
+        "current_target_must_be_in_allowed_targets": true,
+        "do_not_read_gt": true,
+        "do_not_change_score": true,
+        "do_not_change_bbox": true,
+        "do_not_renms": true,
+        "keep_original_open_label": true
+      },
+      "level": 2
+    },
+    {
+      "source_label": "glass (drink container)",
+      "source_label_norm": "glass (drink container)",
+      "status": "l2_main_curated_v0",
+      "reason": "approved_for_main_l2_conservative_v0",
+      "rescue_mode": "conditional_current_target_top1",
+      "allowed_targets": [
+        {
+          "target_name": "wine glass",
+          "target_category_id": 46,
+          "target_contiguous_id": null
+        },
+        {
+          "target_name": "cup",
+          "target_category_id": 47,
+          "target_contiguous_id": null
+        },
+        {
+          "target_name": "bottle",
+          "target_category_id": 44,
+          "target_contiguous_id": null
+        }
+      ],
+      "thresholds": {
+        "min_score": 0.305651,
+        "min_objectness": 0.183378,
+        "min_coco80_pmax": 0.122668,
+        "min_margin80": 0.171875,
+        "min_gate_score80": 0.149833,
+        "target_name_field": "coco80_name",
+        "target_id_field": "coco80_id",
+        "do_not_change_score": true,
+        "do_not_renms": true
+      },
+      "test_time_rule": {
+        "only_apply_when_original_prediction_is_unmapped": true,
+        "target_name_field": "coco80_name",
+        "target_id_field": "coco80_id",
+        "current_target_must_be_in_allowed_targets": true,
+        "do_not_read_gt": true,
+        "do_not_change_score": true,
+        "do_not_change_bbox": true,
+        "do_not_renms": true,
+        "keep_original_open_label": true
+      },
+      "level": 2
+    },
+    {
+      "source_label": "luggage and bags",
+      "source_label_norm": "luggage and bags",
+      "status": "l2_main_curated_v0",
+      "reason": "approved_for_main_l2_conservative_v0",
+      "rescue_mode": "conditional_current_target_top1",
+      "allowed_targets": [
+        {
+          "target_name": "suitcase",
+          "target_category_id": 33,
+          "target_contiguous_id": null
+        },
+        {
+          "target_name": "backpack",
+          "target_category_id": 27,
+          "target_contiguous_id": null
+        },
+        {
+          "target_name": "handbag",
+          "target_category_id": 31,
+          "target_contiguous_id": null
+        }
+      ],
+      "thresholds": {
+        "min_score": 0.489402,
+        "min_objectness": 0.1,
+        "min_coco80_pmax": 0.248215,
+        "min_margin80": 0.59375,
+        "min_gate_score80": 0.153365,
+        "target_name_field": "coco80_name",
+        "target_id_field": "coco80_id",
+        "do_not_change_score": true,
+        "do_not_renms": true
+      },
+      "test_time_rule": {
+        "only_apply_when_original_prediction_is_unmapped": true,
+        "target_name_field": "coco80_name",
+        "target_id_field": "coco80_id",
+        "current_target_must_be_in_allowed_targets": true,
+        "do_not_read_gt": true,
+        "do_not_change_score": true,
+        "do_not_change_bbox": true,
+        "do_not_renms": true,
+        "keep_original_open_label": true
+      },
+      "level": 2
+    },
+    {
+      "source_label": "olive oil",
+      "source_label_norm": "olive oil",
+      "status": "l2_main_curated_v0",
+      "reason": "approved_for_main_l2_conservative_v0",
+      "rescue_mode": "conditional_current_target_top1",
+      "allowed_targets": [
+        {
+          "target_name": "bottle",
+          "target_category_id": 44,
+          "target_contiguous_id": null
+        }
+      ],
+      "thresholds": {
+        "min_score": 0.331802,
+        "min_objectness": 0.179081,
+        "min_coco80_pmax": 0.102146,
+        "min_margin80": 0.523438,
+        "min_gate_score80": 0.148736,
+        "target_name_field": "coco80_name",
+        "target_id_field": "coco80_id",
+        "do_not_change_score": true,
+        "do_not_renms": true
+      },
+      "test_time_rule": {
+        "only_apply_when_original_prediction_is_unmapped": true,
+        "target_name_field": "coco80_name",
+        "target_id_field": "coco80_id",
+        "current_target_must_be_in_allowed_targets": true,
+        "do_not_read_gt": true,
+        "do_not_change_score": true,
+        "do_not_change_bbox": true,
+        "do_not_renms": true,
+        "keep_original_open_label": true
+      },
+      "level": 2
+    },
+    {
+      "source_label": "patty (food)",
+      "source_label_norm": "patty (food)",
+      "status": "l2_main_curated_v0",
+      "reason": "approved_for_main_l2_conservative_v0",
+      "rescue_mode": "conditional_current_target_top1",
+      "allowed_targets": [
+        {
+          "target_name": "sandwich",
+          "target_category_id": 54,
+          "target_contiguous_id": null
+        }
+      ],
+      "thresholds": {
+        "min_score": 0.413074,
+        "min_objectness": 0.167573,
+        "min_coco80_pmax": 0.172007,
+        "min_margin80": 0.609375,
+        "min_gate_score80": 0.185673,
+        "target_name_field": "coco80_name",
+        "target_id_field": "coco80_id",
+        "do_not_change_score": true,
+        "do_not_renms": true
+      },
+      "test_time_rule": {
+        "only_apply_when_original_prediction_is_unmapped": true,
+        "target_name_field": "coco80_name",
+        "target_id_field": "coco80_id",
+        "current_target_must_be_in_allowed_targets": true,
+        "do_not_read_gt": true,
+        "do_not_change_score": true,
+        "do_not_change_bbox": true,
+        "do_not_renms": true,
+        "keep_original_open_label": true
+      },
+      "level": 2
+    },
+    {
+      "source_label": "pop (soda)",
+      "source_label_norm": "pop (soda)",
+      "status": "l2_main_curated_v0",
+      "reason": "approved_for_main_l2_conservative_v0",
+      "rescue_mode": "conditional_current_target_top1",
+      "allowed_targets": [
+        {
+          "target_name": "bottle",
+          "target_category_id": 44,
+          "target_contiguous_id": null
+        },
+        {
+          "target_name": "cup",
+          "target_category_id": 47,
+          "target_contiguous_id": null
+        }
+      ],
+      "thresholds": {
+        "min_score": 0.375376,
+        "min_objectness": 0.101232,
+        "min_coco80_pmax": 0.101305,
+        "min_margin80": 0.28125,
+        "min_gate_score80": 0.12,
+        "target_name_field": "coco80_name",
+        "target_id_field": "coco80_id",
+        "do_not_change_score": true,
+        "do_not_renms": true
+      },
+      "test_time_rule": {
+        "only_apply_when_original_prediction_is_unmapped": true,
+        "target_name_field": "coco80_name",
+        "target_id_field": "coco80_id",
+        "current_target_must_be_in_allowed_targets": true,
+        "do_not_read_gt": true,
+        "do_not_change_score": true,
+        "do_not_change_bbox": true,
+        "do_not_renms": true,
+        "keep_original_open_label": true
+      },
+      "level": 2
+    },
+    {
+      "source_label": "recliner",
+      "source_label_norm": "recliner",
+      "status": "l2_main_curated_v0",
+      "reason": "approved_for_main_l2_conservative_v0",
+      "rescue_mode": "conditional_current_target_top1",
+      "allowed_targets": [
+        {
+          "target_name": "couch",
+          "target_category_id": 63,
+          "target_contiguous_id": null
+        },
+        {
+          "target_name": "chair",
+          "target_category_id": 62,
+          "target_contiguous_id": null
+        }
+      ],
+      "thresholds": {
+        "min_score": 0.293799,
+        "min_objectness": 0.265355,
+        "min_coco80_pmax": 0.097692,
+        "min_margin80": 0.234375,
+        "min_gate_score80": 0.178129,
+        "target_name_field": "coco80_name",
+        "target_id_field": "coco80_id",
+        "do_not_change_score": true,
+        "do_not_renms": true
+      },
+      "test_time_rule": {
+        "only_apply_when_original_prediction_is_unmapped": true,
+        "target_name_field": "coco80_name",
+        "target_id_field": "coco80_id",
+        "current_target_must_be_in_allowed_targets": true,
+        "do_not_read_gt": true,
+        "do_not_change_score": true,
+        "do_not_change_bbox": true,
+        "do_not_renms": true,
+        "keep_original_open_label": true
+      },
+      "level": 2
+    },
+    {
+      "source_label": "side table",
+      "source_label_norm": "side table",
+      "status": "l2_main_curated_v0",
+      "reason": "approved_for_main_l2_conservative_v0",
+      "rescue_mode": "conditional_current_target_top1",
+      "allowed_targets": [
+        {
+          "target_name": "dining table",
+          "target_category_id": 67,
+          "target_contiguous_id": null
+        }
+      ],
+      "thresholds": {
+        "min_score": 0.337805,
+        "min_objectness": 0.1,
+        "min_coco80_pmax": 0.169018,
+        "min_margin80": 0.367188,
+        "min_gate_score80": 0.128921,
+        "target_name_field": "coco80_name",
+        "target_id_field": "coco80_id",
+        "do_not_change_score": true,
+        "do_not_renms": true
+      },
+      "test_time_rule": {
+        "only_apply_when_original_prediction_is_unmapped": true,
+        "target_name_field": "coco80_name",
+        "target_id_field": "coco80_id",
+        "current_target_must_be_in_allowed_targets": true,
+        "do_not_read_gt": true,
+        "do_not_change_score": true,
+        "do_not_change_bbox": true,
+        "do_not_renms": true,
+        "keep_original_open_label": true
+      },
+      "level": 2
+    },
+    {
+      "source_label": "sofa bed",
+      "source_label_norm": "sofa bed",
+      "status": "l2_main_curated_v0",
+      "reason": "approved_for_main_l2_conservative_v0",
+      "rescue_mode": "conditional_current_target_top1",
+      "allowed_targets": [
+        {
+          "target_name": "couch",
+          "target_category_id": 63,
+          "target_contiguous_id": null
+        },
+        {
+          "target_name": "bed",
+          "target_category_id": 65,
+          "target_contiguous_id": null
+        }
+      ],
+      "thresholds": {
+        "min_score": 0.382658,
+        "min_objectness": 0.1879,
+        "min_coco80_pmax": 0.179668,
+        "min_margin80": 0.453125,
+        "min_gate_score80": 0.210621,
+        "target_name_field": "coco80_name",
+        "target_id_field": "coco80_id",
+        "do_not_change_score": true,
+        "do_not_renms": true
+      },
+      "test_time_rule": {
+        "only_apply_when_original_prediction_is_unmapped": true,
+        "target_name_field": "coco80_name",
+        "target_id_field": "coco80_id",
+        "current_target_must_be_in_allowed_targets": true,
+        "do_not_read_gt": true,
+        "do_not_change_score": true,
+        "do_not_change_bbox": true,
+        "do_not_renms": true,
+        "keep_original_open_label": true
+      },
+      "level": 2
+    },
+    {
+      "source_label": "soft drink",
+      "source_label_norm": "soft drink",
+      "status": "l2_main_curated_v0",
+      "reason": "approved_for_main_l2_conservative_v0",
+      "rescue_mode": "conditional_current_target_top1",
+      "allowed_targets": [
+        {
+          "target_name": "bottle",
+          "target_category_id": 44,
+          "target_contiguous_id": null
+        },
+        {
+          "target_name": "cup",
+          "target_category_id": 47,
+          "target_contiguous_id": null
+        }
+      ],
+      "thresholds": {
+        "min_score": 0.398402,
+        "min_objectness": 0.153642,
+        "min_coco80_pmax": 0.127536,
+        "min_margin80": 0.328125,
+        "min_gate_score80": 0.140722,
+        "target_name_field": "coco80_name",
+        "target_id_field": "coco80_id",
+        "do_not_change_score": true,
+        "do_not_renms": true
+      },
+      "test_time_rule": {
+        "only_apply_when_original_prediction_is_unmapped": true,
+        "target_name_field": "coco80_name",
+        "target_id_field": "coco80_id",
+        "current_target_must_be_in_allowed_targets": true,
+        "do_not_read_gt": true,
+        "do_not_change_score": true,
+        "do_not_change_bbox": true,
+        "do_not_renms": true,
+        "keep_original_open_label": true
+      },
+      "level": 2
+    },
+    {
+      "source_label": "spatula",
+      "source_label_norm": "spatula",
+      "status": "l2_main_curated_v0",
+      "reason": "approved_for_main_l2_conservative_v0",
+      "rescue_mode": "conditional_current_target_top1",
+      "allowed_targets": [
+        {
+          "target_name": "fork",
+          "target_category_id": 48,
+          "target_contiguous_id": null
+        },
+        {
+          "target_name": "spoon",
+          "target_category_id": 50,
+          "target_contiguous_id": null
+        },
+        {
+          "target_name": "knife",
+          "target_category_id": 49,
+          "target_contiguous_id": null
+        }
+      ],
+      "thresholds": {
+        "min_score": 0.271358,
+        "min_objectness": 0.141058,
+        "min_coco80_pmax": 0.096031,
+        "min_margin80": 0.1875,
+        "min_gate_score80": 0.12,
+        "target_name_field": "coco80_name",
+        "target_id_field": "coco80_id",
+        "do_not_change_score": true,
+        "do_not_renms": true
+      },
+      "test_time_rule": {
+        "only_apply_when_original_prediction_is_unmapped": true,
+        "target_name_field": "coco80_name",
+        "target_id_field": "coco80_id",
+        "current_target_must_be_in_allowed_targets": true,
+        "do_not_read_gt": true,
+        "do_not_change_score": true,
+        "do_not_change_bbox": true,
+        "do_not_renms": true,
+        "keep_original_open_label": true
+      },
+      "level": 2
+    },
+    {
+      "source_label": "telephone set",
+      "source_label_norm": "telephone set",
+      "status": "l2_main_curated_v0",
+      "reason": "approved_for_main_l2_conservative_v0",
+      "rescue_mode": "conditional_current_target_top1",
+      "allowed_targets": [
+        {
+          "target_name": "cell phone",
+          "target_category_id": 77,
+          "target_contiguous_id": null
+        }
+      ],
+      "thresholds": {
+        "min_score": 0.355964,
+        "min_objectness": 0.235513,
+        "min_coco80_pmax": 0.097933,
+        "min_margin80": 0.390625,
+        "min_gate_score80": 0.172838,
+        "target_name_field": "coco80_name",
+        "target_id_field": "coco80_id",
+        "do_not_change_score": true,
+        "do_not_renms": true
+      },
+      "test_time_rule": {
+        "only_apply_when_original_prediction_is_unmapped": true,
+        "target_name_field": "coco80_name",
+        "target_id_field": "coco80_id",
+        "current_target_must_be_in_allowed_targets": true,
+        "do_not_read_gt": true,
+        "do_not_change_score": true,
+        "do_not_change_bbox": true,
+        "do_not_renms": true,
+        "keep_original_open_label": true
+      },
+      "level": 2
+    },
+    {
+      "source_label": "tricycle",
+      "source_label_norm": "tricycle",
+      "status": "l2_main_curated_v0",
+      "reason": "approved_for_main_l2_conservative_v0",
+      "rescue_mode": "conditional_current_target_top1",
+      "allowed_targets": [
+        {
+          "target_name": "bicycle",
+          "target_category_id": 2,
+          "target_contiguous_id": null
+        },
+        {
+          "target_name": "motorcycle",
+          "target_category_id": 4,
+          "target_contiguous_id": null
+        }
+      ],
+      "thresholds": {
+        "min_score": 0.357629,
+        "min_objectness": 0.149317,
+        "min_coco80_pmax": 0.175275,
+        "min_margin80": 0.328125,
+        "min_gate_score80": 0.163448,
+        "target_name_field": "coco80_name",
+        "target_id_field": "coco80_id",
+        "do_not_change_score": true,
+        "do_not_renms": true
+      },
+      "test_time_rule": {
+        "only_apply_when_original_prediction_is_unmapped": true,
+        "target_name_field": "coco80_name",
+        "target_id_field": "coco80_id",
+        "current_target_must_be_in_allowed_targets": true,
+        "do_not_read_gt": true,
+        "do_not_change_score": true,
+        "do_not_change_bbox": true,
+        "do_not_renms": true,
+        "keep_original_open_label": true
+      },
+      "level": 2
+    },
+    {
+      "source_label": "van",
+      "source_label_norm": "van",
+      "status": "l2_main_curated_v0",
+      "reason": "approved_for_main_l2_conservative_v0",
+      "rescue_mode": "conditional_current_target_top1",
+      "allowed_targets": [
+        {
+          "target_name": "car",
+          "target_category_id": 3,
+          "target_contiguous_id": null
+        },
+        {
+          "target_name": "truck",
+          "target_category_id": 8,
+          "target_contiguous_id": null
+        },
+        {
+          "target_name": "bus",
+          "target_category_id": 6,
+          "target_contiguous_id": null
+        }
+      ],
+      "thresholds": {
+        "min_score": 0.326207,
+        "min_objectness": 0.200163,
+        "min_coco80_pmax": 0.106978,
+        "min_margin80": 0.210938,
+        "min_gate_score80": 0.147581,
+        "target_name_field": "coco80_name",
+        "target_id_field": "coco80_id",
+        "do_not_change_score": true,
+        "do_not_renms": true
+      },
+      "test_time_rule": {
+        "only_apply_when_original_prediction_is_unmapped": true,
+        "target_name_field": "coco80_name",
+        "target_id_field": "coco80_id",
+        "current_target_must_be_in_allowed_targets": true,
+        "do_not_read_gt": true,
+        "do_not_change_score": true,
+        "do_not_change_bbox": true,
+        "do_not_renms": true,
+        "keep_original_open_label": true
+      },
+      "level": 2
+    }
+  ]
+}

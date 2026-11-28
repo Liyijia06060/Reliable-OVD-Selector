@@ -1,0 +1,3 @@
+experiment: post_align
+description: Support selection and open-label NMS, then mapping
+method: post_align

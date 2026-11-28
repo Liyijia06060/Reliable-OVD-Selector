@@ -1,0 +1,10 @@
+paths:
+  selector: ../models/Selector.joblib
+  yolo: ../models/local/yolov10n.pt
+  clip_checkpoint: ../models/local/open_clip_pytorch_model.bin
+  faiss: ../assets/lexicons/lexicon_ViTL14_336_openai
+  images: ../assets/local/images
+device: cpu
+
+upstream:
+  faiss_use_gpu: 0

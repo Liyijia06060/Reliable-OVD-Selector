@@ -1,0 +1,81 @@
+{
+  "detection": [
+    "objectness",
+    "area_ratio",
+    "small_mask"
+  ],
+  "retrieval": [
+    "objectness",
+    "clip_p1",
+    "open_top1_logit",
+    "margin_open_logit",
+    "area_ratio",
+    "small_mask",
+    "score_base"
+  ],
+  "reference": [
+    "objectness",
+    "clip_p1",
+    "open_top1_logit",
+    "margin_open_logit",
+    "coco80_pmax",
+    "margin80",
+    "gate_score80",
+    "area_ratio",
+    "small_mask",
+    "yolo_clip_agree",
+    "open_top1_vs_coco_logit_gap",
+    "score_base"
+  ],
+  "negative": [
+    "objectness",
+    "clip_p1",
+    "open_top1_logit",
+    "margin_open_logit",
+    "coco80_pmax",
+    "margin80",
+    "gate_score80",
+    "neg_margin_logit",
+    "area_ratio",
+    "small_mask",
+    "yolo_clip_agree",
+    "open_top1_vs_coco_logit_gap",
+    "score_base"
+  ],
+  "stability": [
+    "objectness",
+    "clip_p1",
+    "open_top1_logit",
+    "margin_open_logit",
+    "coco80_pmax",
+    "margin80",
+    "gate_score80",
+    "neg_margin_logit",
+    "area_ratio",
+    "small_mask",
+    "yolo_clip_agree",
+    "crop_consistency",
+    "jitter_consistency",
+    "open_top1_vs_coco_logit_gap",
+    "score_base"
+  ],
+  "full": [
+    "objectness",
+    "clip_p1",
+    "open_top1_logit",
+    "margin_open_logit",
+    "coco80_pmax",
+    "margin80",
+    "gate_score80",
+    "neg_margin_logit",
+    "area_ratio",
+    "small_mask",
+    "yolo_clip_agree",
+    "crop_consistency",
+    "jitter_consistency",
+    "open_topk_entropy",
+    "open_top1_vs_topk_mean_gap",
+    "open_top1_vs_coco_logit_gap",
+    "score_base"
+  ]
+}

@@ -1,0 +1,4 @@
+experiment: frozen
+description: Frozen upstream emitted endpoint
+method: frozen
+candidate_pool: endpoint

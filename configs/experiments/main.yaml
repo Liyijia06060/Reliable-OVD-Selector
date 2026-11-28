@@ -1,0 +1,3 @@
+experiment: main
+description: Full candidate support selection; historical fallback mapping
+method: support

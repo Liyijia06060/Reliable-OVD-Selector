@@ -1,0 +1,4 @@
+dataset: coco_train20k
+split: development
+paths:
+  image_ids: ../../src/reliable_ovd_selector/resources/train20k_image_ids.json

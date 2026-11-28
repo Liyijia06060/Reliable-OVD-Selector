@@ -1,0 +1,88 @@
+[
+  {
+    "source": "Selector/train2017_select20k_seed20260705/select_train2017_20k.py",
+    "sha256": "b1b4fdeb5f0a7aa1f285b7804a0ae8109accd65c993d9f3f21ede586fa7521ca",
+    "bytes": 23943,
+    "reference": "legacy/reference/select_train2017_20k.py",
+    "availability": "included unchanged"
+  },
+  {
+    "source": "src4/1_rescore.py",
+    "sha256": "cd2ce40448e1d0fdbd18f0c14706716123d39fae2351aa4bec3d947fe52b33be",
+    "bytes": 17339,
+    "reference": "legacy/reference/1_rescore.py",
+    "availability": "included unchanged"
+  },
+  {
+    "source": "src4/2_build_pred.py",
+    "sha256": "654ad7783f90877138d6b48d59655d0d330668b5ca3305843918653705dc7b57",
+    "bytes": 5290,
+    "reference": "legacy/reference/2_build_pred.py",
+    "availability": "included unchanged"
+  },
+  {
+    "source": "src4/3_L_apply.py",
+    "sha256": "f9c9a8f5fdbbf6a600c1a9b284c0b9cf0aad94b4c6071dbc729ac97157d2fbb8",
+    "bytes": 20440,
+    "reference": "legacy/reference/3_L_apply.py",
+    "availability": "included unchanged"
+  },
+  {
+    "source": "src4/4_support_pool.py",
+    "sha256": "ff48b105956bf914a4a7053fe2a71bba14c5a6d98b18cb95f30b42af5182ce06",
+    "bytes": 33631,
+    "reference": "legacy/reference/4_support_pool.py",
+    "availability": "included unchanged"
+  },
+  {
+    "source": "src4/5_train_selector.py",
+    "sha256": "386e26cfc54e6829735df4a78c48d564556304dd4c8631c5aa35bdfbe5235c6a",
+    "bytes": 27620,
+    "reference": "legacy/reference/5_train_selector.py",
+    "availability": "included unchanged"
+  },
+  {
+    "source": "src4/align.py",
+    "sha256": "a2d852f706d4f099ae06510e4f1657bf1a7eebdce86903119ebd795ac69466df",
+    "bytes": 28593,
+    "reference": "legacy/reference/align.py",
+    "availability": "included unchanged"
+  },
+  {
+    "source": "src4/eval.py",
+    "sha256": "4b869933e89232bdd30649fedd5e0c8bb5c087f792364fb1e6c760c255594d92",
+    "bytes": 41959,
+    "reference": "legacy/reference/eval.py",
+    "availability": "included unchanged"
+  },
+  {
+    "source": "src4/inference.py",
+    "sha256": "78bb8bfbe42962bf83f1d327075538007a054283bce28fe4bc3cc8c94da1cbb8",
+    "bytes": 68020,
+    "reference": "legacy/reference/inference.py",
+    "availability": "included unchanged"
+  },
+  {
+    "source": "src4/Rescue/L1.json",
+    "sha256": "680451b783e842b7308e2e3f7e913570ae1f25f777e280293de52cb5f704ca04",
+    "bytes": 140450,
+    "reference": null,
+    "availability": "author archive; not distributed"
+  },
+  {
+    "source": "src4/Rescue/L2.json",
+    "sha256": "9ce290588972964e416e480b9614890e4bc69dbdff3944ac1d38df90405edc2c",
+    "bytes": 181503,
+    "reference": null,
+    "availability": "author archive; not distributed"
+  },
+  {
+    "source": "src4/Selector.joblib",
+    "sha256": "38b4d81bce981e0a0ea79abd6ea4b1cdeb8a4e354725a9744e516891f01031ca",
+    "bytes": 14469,
+    "reference": null,
+    "availability": "fitted model retained; result metadata omitted from release artifact",
+    "release_asset": "models/Selector.joblib",
+    "release_sha256": "9a05050830e7c94c94a52915a254ea457da5d4bd709edb4c7184e18178fb6786"
+  }
+]

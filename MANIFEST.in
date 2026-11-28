@@ -1,0 +1,14 @@
+include README*.md LICENSE_STATUS.md requirements*.txt
+recursive-include docs *.md
+recursive-include configs *.yaml
+global-exclude *.local.yaml
+recursive-include tests *.py
+include scripts/verify_frozen.py scripts/verify_evidence.py
+include legacy/README.md legacy/sha256.json
+recursive-include legacy/reference *.py
+include assets/historical/feature_groups_31d.json
+include assets/lexicons/README.md models/README.md
+include models/Selector.joblib
+include assets/lexicons/lexicon_ViTL14_336_openai/vocab.txt
+include assets/lexicons/lexicon_ViTL14_336_openai/T.npy
+include assets/lexicons/lexicon_ViTL14_336_openai/index.faiss

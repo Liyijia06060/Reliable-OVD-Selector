@@ -1,0 +1,3 @@
+experiment: shuffled
+description: Candidate support scores permuted with fixed seed
+method: shuffled

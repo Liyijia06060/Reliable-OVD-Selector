@@ -1,0 +1,11 @@
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.joblib binary
+*.faiss binary
+*.npy binary
+# Preserve the original vocabulary byte-for-byte on every platform.
+assets/lexicons/lexicon_ViTL14_336_openai/vocab.txt -text
+src/reliable_ovd_selector/resources/train20k_image_ids*.json -text whitespace=cr-at-eol
+# Preserve archival bytes, including original trailing spaces.
+legacy/reference/*.py -text whitespace=-blank-at-eol,cr-at-eol
